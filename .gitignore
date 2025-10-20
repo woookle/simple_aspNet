@@ -1,0 +1,40 @@
+# .NET build outputs
+bin/
+obj/
+
+# NuGet
+.nuget/
+nuget.exe
+*.nupkg
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+# EF Core Migrations (можно раскомментировать если нужны)
+# Migrations/
+
+# Runtime data
+app.db*
+*.db
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+
+# Logs
+*.log
+
+# User-specific files
+*.suo
+*.user
+*.userprefs
+
+# Build results
+*.csproj.user
