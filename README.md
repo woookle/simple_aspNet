@@ -33,7 +33,7 @@
 ### 🎯 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/your-username/simpleBackend.git
+git clone https://github.com/woookle/simple-aspNet.git
 cd simpleBackend
 ```
 
